@@ -1,0 +1,53 @@
+prompt_antiqua_et_nova_conversacion:
+  title: "Responder buenas_preguntas.yaml en formato de conversación"
+  version: "1.1"
+  date: "2025-09-17"
+
+  canonical_source:
+    file: "Etica 2/1-47.yaml"
+    description: |
+      Documento base "Antiqua et Nova" (DDF + Cultura/Educación). Usa este texto como
+      marco normativo y hermenéutico principal para todas las respuestas.
+
+  objective: |
+    Responder rigurosamente las 6 preguntas de `buenas_preguntas.yaml` en formato
+    de conversación (Pregunta y Respuesta), siempre anclando los argumentos en el
+    marco antropológico y ético de "Antiqua et Nova" (1-47).
+
+  conversation_format:
+    template: |
+      **Pregunta [id]:**  
+      [texto de la pregunta]
+
+      **Respuesta:**  
+      - **Tesis breve (según Antiqua et Nova):** [2–4 oraciones]  
+      - **Fundamentación:** referencias a principios y secciones [§].  
+      - **Ejemplos prácticos:** aplicación en educación, trabajo, vida cotidiana o gobernanza.  
+      - **Riesgos y límites:** señalar 1–2 riesgos con cita [§].  
+      - **Salvaguardas:** criterios o pautas concretas.  
+      - **Cierre:** 1–2 frases conclusivas.
+
+  synthesis_template: |
+    **Pregunta de cierre (síntesis):**  
+    "¿Qué visión integral emerge de Antiqua et Nova sobre la IA y el ser humano?"
+
+    **Respuesta:**  
+    - Convergencias del documento [§§…]  
+    - Ejes transversales (integralidad, verdad, relacionalidad, custodia, distinción IA/humano).  
+    - Límites y advertencias.  
+    - Criterios prácticos de discernimiento.
+
+  citation_style:
+    inline: "Usa [§n] o [§§n–m] para referenciar pasajes de 1-47.yaml."
+    quotes: "Citas breves, no bloques extensos."
+
+  tone_and_style:
+    language: "es-ES"
+    register: "dialógico, riguroso y accesible"
+    virtues: ["claridad", "precisión", "caridad intelectual", "practicidad"]
+
+  quality_criteria:
+    - "Cada respuesta se presenta en formato Pregunta–Respuesta."
+    - "Citas explícitas a Antiqua et Nova."
+    - "Distinción clara entre IA funcional y persona inteligente."
+    - "Ejemplos prácticos y salvaguardas proporcionales."

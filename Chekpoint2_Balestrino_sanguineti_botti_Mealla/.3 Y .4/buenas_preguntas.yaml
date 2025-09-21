@@ -1,0 +1,29 @@
+buenas_preguntas_por_cuestion:
+  
+  1_desafio_central:
+    pregunta: "¿Cómo podemos discernir entre el progreso tecnológico auténtico y la mera fascinación por la novedad cuando la IA genera producciones indistinguibles de las humanas?"
+    enfoque: "Criterios de discernimiento en el 'cambio de época'"
+    
+  2_fundamento_antropologico:
+    pregunta: "Si la inteligencia humana es un don divino 'integral y encarnado' que abarca razón, intuición y sentidos moral-estético-religioso, ¿qué aspectos específicos de nuestra humanidad corremos el riesgo de perder al delegar decisiones en la IA?"
+    enfoque: "Dimensiones irreductibles de la inteligencia humana"
+    
+  3_distincion_esencial:
+    pregunta: "¿Por qué es 'engañoso' usar la misma palabra 'inteligencia' para humanos y máquinas, y qué consecuencias prácticas tiene esta confusión conceptual en la educación y las relaciones laborales?"
+    enfoque: "Claridad conceptual y sus implicaciones sociales"
+    
+  4_limites_y_riesgos:
+    pregunta: "¿En qué situaciones concretas de nuestra vida cotidiana corremos el riesgo de 'perder el sentido de la totalidad' por depender excesivamente de la IA, y cómo podemos preservar nuestra capacidad de visión integral?"
+    enfoque: "Aplicación práctica del riesgo de reduccionismo"
+    
+  5_responsabilidad_etica:
+    pregunta: "¿Cómo podemos diseñar sistemas de gobernanza que garanticen que la responsabilidad moral permanezca siempre en manos humanas, sin frenar el desarrollo tecnológico?"
+    enfoque: "Equilibrio entre innovación y responsabilidad"
+    
+  6_orientacion_bien_comun:
+    pregunta: "¿Qué criterios concretos deberíamos usar para evaluar si una aplicación de IA contribuye realmente al 'desarrollo humano integral' y no solo a la eficiencia económica?"
+    enfoque: "Métricas del bien común vs. métricas puramente funcionales"
+
+meta_pregunta_integradora:
+  pregunta: "¿Cómo podemos cultivar la 'sabiduría del corazón' necesaria para integrar 'antigua y nueva sabiduría' en nuestra relación con la inteligencia artificial?"
+  enfoque: "Síntesis práctica de todas las cuestiones"
